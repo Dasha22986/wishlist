@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>Wish list ✨</title>
+<style>
+  :root {
+    --bg: #0b111a;
+    --card: #12171f;
+    --gold: #ffd700;
+    --cream: #fff8e7;
+    --snow: #f0f8ff;
+    --accent: #1a1a2e;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg); color: var(--cream); line-height: 1.4; overflow-x: hidden;
+  }
+  .container { max-width: 600px; margin: 0 auto; padding: 16px; }
+  .snow-row { text-align: center; margin: 12px 0; font-size: 14px; color: var(--snow); }
+  header { text-align: center; margin: 24px 0; }
+  h1 { margin: 0; font-size: 36px; color: var(--gold); font-weight: 700; font-family: 'Georgia', serif; }
+  .sub { margin-top: 6px; font-style: italic; font-size: 22px; color: var(--gold); font-family: 'Georgia', serif; }
+  .sub::before, .sub::after { content: "✦"; margin: 0 8px; }
+  .item-block { background: var(--card); border-radius: 16px; padding: 20px; margin: 20px 0; text-align: center; box-shadow: 0 4px 12px rgba(0,0,0,0.3); }
+  .item-title { font-size: 20px; font-weight: 600; color: var(--cream); margin-bottom: 4px; }
+  .item-note { font-size: 14px; font-style: italic; color: #ffdab9; margin-bottom: 8px; }
+  .link-btn { display: inline-block; margin: 8px 0; padding: 12px 20px; background: linear-gradient(135deg, var(--gold), #b8860b); color: #000; text-decoration: none; border-radius: 12px; font-size: 15px; font-weight: 600; border: 2px solid var(--gold); box-shadow: 0 2px 6px rgba(255,215,0,0.4); }
+  .link-btn:hover { transform: translateY(-2px); box-shadow: 0 4px 10px rgba(255,215,0,0.5); }
+  .tabs { display: flex; justify-content: center; gap: 12px; margin: 24px 0; flex-wrap: wrap; }
+  .tab { padding: 10px 20px; background: var(--accent); color: var(--gold); border-radius: 30px; font-size: 14px; font-weight: 600; border: 2px solid var(--gold); cursor: pointer; }
+  .tab.active { background: var(--gold); color: var(--bg); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px; margin: 16px 0; }
+  .grid-item { background: var(--card); border-radius: 14px; padding: 14px; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
+  .grid-name { font-size: 14px; color: var(--cream); margin-bottom: 6px; }
+  .grid-link { font-size: 12px; color: var(--gold); text-decoration: none; }
+  .grid-link:hover { text-decoration: underline; }
+  .list-section { margin: 36px 0; }
+  .list-title { text-align: center; font-size: 24px; color: var(--gold); margin-bottom: 20px; font-family: 'Georgia', serif; }
+  .list-btn { display: block; width: 100%; padding: 14px; margin: 8px 0; background: linear-gradient(135deg, var(--gold), #b8860b); color: #000; text-decoration: none; border-radius: 12px; text-align: center; font-size: 14px; font-weight: 600; border: 2px solid var(--gold); box-shadow: 0 2px 6px rgba(255,215,0,0.4); }
+  .list-btn:hover { transform: translateY(-2px); }
+  footer { text-align: center; font-size: 12px; color: #666; margin: 32px 0; }
+</style>
+</head>
+<body>
+<div class="container">
+  <div class="snow-row">❄ ✦ ❅ ✦ ❆ ✦ ❄ ✦ ❅ ✦ ❆ ✦ ❄ ✦ ❅ ✦ ❆</div>
+  <header>
+    <h1>Wish list ✨</h1>
+    <div class="sub">Топ фавориток</div>
+  </header>
+
+  <div class="snow-row">❄ ✦ ❅ ✦ ❆ ✦ ❄ ✦ ❅ ✦ ❆ ✦ ❄ ✦ ❅ ✦ ❆</div>
+
+  <!-- Товар 1 -->
+  <div class="item-block">
+    <div class="item-title"> бронзер catrice</div>
+    <a href="https://ozon.ru/t/jwvoXUP" class="link-btn" target="_blank">Открыть на Ozon</a>
+  </div>
+
+  <!-- Товар 2 -->
+  <div class="item-block">
+    <div class="item-title"> пижамка</div>
+    <div class="item-note">(очень надеюсь, что на неё спадёт цена 🙏🏻)</div>
+    <div style="font-weight:600; margin-bottom:6px;"</div>
+    <a href="https://www.wildberries.ru/catalog/370682724/detail.aspx?size=541915942" class="link-btn" target="_blank">Открыть на Wildberries</a>
+  </div>
+
+  <!-- Вкладки таблицы -->
+  <div class="tabs">
+    <button class="tab active" data-tab="socks">🧦 Носочки</button>
+    <button class="tab" data-tab="body"> Уход за телом</button>
+    <button class="tab" data-tab="face"> Уход за лицом</button>
+  </div>
+
+  <!-- Носочки -->
+  <div id="socks" class="grid">
+    <div class="grid-item">
+      <div class="grid-name">носочки шерстяные</div>
+      <a href="https://ozon.ru/t/1NYixmy" class="grid-link" target="_blank">Открыть</a>
+    </div>
+    <div class="grid-item">
+      <div class="grid-name">носочки с сердечками</div>
+      <a href="https://ozon.ru/t/QG0wE4b" class="grid-link" target="_blank">Открыть</a>
+    </div>
+  </div>
+
+  <!-- Уход за телом -->
+  <div id="body" class="grid" style="display:none;">
+    <div class="grid-item">
+      <div class="grid-name">лосьон для тела</div>
+      <a href="https://ozon.ru/t/d1A9c8x" class="grid-link" target="_blank">Открыть</a>
+    </div>
+    <div class="grid-item">
+      <div class="grid-name">мерцающее молочко для тела</div>
+      <a href="https://ozon.ru/t/g5yp2kX" class="grid-link" target="_blank">Открыть</a>
+    </div>
+    <div class="grid-item">
+      <div class="grid-name">парфюмированный крем</div>
+      <a href="https://ozon.ru/t/U4RqrkJ" class="grid-link" target="_blank">Открыть</a>
+    </div>
+  </div>
+
+  <!-- Уход за лицом -->
+  <div id="face" class="grid" style="display:none;">
+    <div class="grid-item">
+      <div class="grid-name">GELTEK ночной питательный крем</div>
+      <a href="https://ozon.ru/t/RQNjoAJ" class="grid-link" target="_blank">Открыть</a>
+    </div>
+    <div class="grid-item">
+      <div class="grid-name">GELTEK дневной крем</div>
+      <a href="https://ozon.ru/t/icXGxuB" class="grid-link" target="_blank">Открыть</a>
+    </div>
+  </div>
+
+  <div class="snow-row">❄ ✦ ❅ ✦ ❆ ✦ ❄ ✦ ❅ ✦ ❆ ✦ ❄ ✦ ❅ ✦ ❆</div>
+
+  <!-- Страница 2: кликабельный список ссылок -->
+  <div class="list-section">
+    <div class="list-title">Все ссылки — кликабельный список</div>
+    <a href="https://ozon.ru/t/jwvoXUP" class="list-btn" target="_blank">бронзер catrice → https://ozon.ru/t/jwvoXUP</a>
+    <a href="https://www.wildberries.ru/catalog/370682724/detail.aspx?size=541915942" class="list-btn" target="_blank">пижамка ZAKHAROVA → https://www.wildberries.ru/catalog/370682724/detail.aspx?size=541915942</a>
+    <a href="https://ozon.ru/t/1NYixmy" class="list-btn" target="_blank">носочки шерстяные → https://ozon.ru/t/1NYixmy</a>
+    <a href="https://ozon.ru/t/QG0wE4b" class="list-btn" target="_blank">носочки с сердечками → https://ozon.ru/t/QG0wE4b</a>
+    <a href="https://ozon.ru/t/d1A9c8x" class="list-btn" target="_blank">лосьон для тела → https://ozon.ru/t/d1A9c8x</a>
+    <a href="https://ozon.ru/t/g5yp2kX" class="list-btn" target="_blank">мерцающее молочко для тела → https://ozon.ru/t/g5yp2kX</a>
+    <a href="https://ozon.ru/t/U4RqrkJ" class="list-btn" target="_blank">парфюмированный крем → https://ozon.ru/t/U4RqrkJ</a>
+    <a href="https://ozon.ru/t/RQNjoAJ" class="list-btn" target="_blank">GELTEK ночной питательный крем → https://ozon.ru/t/RQNjoAJ</a>
+    <a href="https://ozon.ru/t/icXGxuB" class="list-btn" target="_blank">GELTEK дневной крем → https://ozon.ru/t/icXGxuB</a>
+  </div>
+
+  <footer>Wish list ✨ — новогодний список желаний</footer>
+</div>
+
+<script>
+  const tabs = document.querySelectorAll('.tab');
+  const panels = document.querySelectorAll('.grid');
+  tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => t.classList.remove('active'));
+      tab.classList.add('active');
+      const target = tab.dataset.tab;
+      panels.forEach(p => {
+        p.style.display = p.id === target ? 'grid' : 'none';
+      });
+    });
+  });
+</script>
+</body>
+</html>
